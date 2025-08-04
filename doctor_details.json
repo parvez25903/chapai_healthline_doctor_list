@@ -565,7 +565,7 @@
         ]
       },
       {
-        "hospitalId": "",
+        "hospitalId": "hos-1",
         "hospital_name": "গ্রামীন চেম্বার ",
         "location": "বড় ইন্দারামোড়, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
