@@ -14,6 +14,7 @@
         "hospital_name": "সিটি হাসপাতাল",
         "location": "হাসপাতাল মোড়, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতিদিন",
@@ -37,6 +38,7 @@
       {
         "hospitalId": "",
         "hospital_name": "মমতা হাসপাতাল",
+        "room_number":"101",
         "location": "হাসপাতাল মোড়, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
         "days": [
@@ -71,6 +73,7 @@
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতি শুক্রবার",
@@ -89,6 +92,7 @@
         "hospitalId": "",
         "hospital_name": "মহানন্দা স্পেশালাইজ হাসপাতাল",
         "location": "শান্তিমোড় , চাঁপাইনবাবগঞ্জ সদর",
+        "room_number":"101",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
         "days": [
           {
@@ -111,6 +115,7 @@
     "degree": "এমবিবিএস, বিসিএস (স্বাস্থ্য), এমএস (সার্জারী)",
     "doctorId": "doc_0003",
     "group": "surgary",
+  
     "type": "সার্জারী বিষয়ে অভিজ্ঞ",
     "position": "কনসালটেন্ট-সার্জারী বিভাগ, রাজশাহী মেডিকেল কলেজ হাসপাতাল",
     "chember": [
@@ -119,6 +124,7 @@
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতি শুক্রবার",
@@ -140,6 +146,7 @@
     "degree": "এমবিবিএস, (সিসিডি) বারডেম, ঢাকা। সিএমইউ (আল্ট্রা), ডিএমইউ (আল্ট্রা), এমপিএইচ(মা ও শিশু)",
     "doctorId": "doc_0004",
     "group": "gyne",
+    
     "type": "গাইনী ও প্রসূতি রোগে অভিজ্ঞ ও সার্জন",
     "position": "",
     "chember": [
@@ -147,6 +154,7 @@
         "hospitalId": "",
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
+        "room_number":"101",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
         "days": [
           {
@@ -193,6 +201,7 @@
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "শনিবার থেকে বৃহস্পতিবার",
@@ -228,6 +237,7 @@
         "hospital_name": "চাঁপাই এপোলো হাসপাতাল",
         "location": "আরামবাগ, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "শনিবার থেকে বৃহস্পতিবার",
@@ -262,6 +272,7 @@
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতি দিন",
@@ -287,6 +298,7 @@
         "hospital_name": "মডেল হাসপাতাল",
         "location": "শান্তিমোড়, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতি দিন",
@@ -320,6 +332,7 @@
       {
         "hospitalId": "",
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
+        "room_number":"101",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
         "days": [
@@ -357,6 +370,7 @@
         "hospitalId": "",
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
+        "room_number":"101",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
         "days": [
           {
@@ -377,6 +391,7 @@
         "hospital_name": "জমজম  হাসপাতাল",
         "location": "হাসপাতাল রোগ, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "মাসের ২য় ও ৪র্থ শুক্রবার",
@@ -395,6 +410,7 @@
         "hospitalId": "",
         "hospital_name": "মহানন্দা স্পেশালাইজ হাসপাতাল",
         "location": "শান্তিমোড় , চাঁপাইনবাবগঞ্জ সদর",
+        "room_number":"101",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
         "days": [
           {
@@ -419,6 +435,7 @@
     "group": "medicin",
     "type": "জেনারেল ফিজিশিয়ান ",
     "position": "",
+    "room_number":"101",
     "details": "ব্যাথা, চর্ম-যৌন,এজমা, মা ও শিশু রোগে অভিজ্ঞ",
     "chember": [
       {
@@ -426,6 +443,7 @@
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতি দিন",
@@ -462,6 +480,7 @@
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "শনিবার থেকে বৃহস্পতিবার",
@@ -508,6 +527,7 @@
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতি দিন",
@@ -544,6 +564,7 @@
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতি দিন",
@@ -568,6 +589,7 @@
         "hospitalId": "hos-1",
         "hospital_name": "গ্রামীন চেম্বার ",
         "location": "বড় ইন্দারামোড়, চাঁপাইনবাবগঞ্জ সদর",
+        "room_number":"101",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
         "days": [
           {
@@ -605,6 +627,7 @@
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতি দিন",
@@ -635,12 +658,14 @@
     "type": "শিশু রোগ বিশেষজ্ঞ",
     "position": "অধ্যাপক ও বিভাগীয় প্রধান- শিশুরোগ বিভাগ, বারিন্দ মেডিকেল কলেজ",
     "details": "",
+    
     "chember": [
       {
         "hospitalId": "",
         "hospital_name": "ডি-স্ক্যান হাসপাতাল",
         "location": "শান্তিমোড়ের ১০০ গজ দক্ষিণে, চাঁপাইনবাবগঞ্জ সদর",
         "map_location": "https://maps.google.com/?q=24.5965,88.2775",
+        "room_number":"101",
         "days": [
           {
             "day": "প্রতি শুক্রবার",
